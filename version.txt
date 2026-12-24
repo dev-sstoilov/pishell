@@ -1,0 +1,7 @@
+version=0.2.0
+sha256=3abb3dea86efafb76b0e1175f1d1b160b4407e4b5ecbd769642fd270ec57db3f
+date=2026-12-24
+notes:
+- New Task Manager with Processes and Performance views
+- Automatic updates, with an Updates page in Settings
+- Falls back to the previous version if an update keeps crashing
