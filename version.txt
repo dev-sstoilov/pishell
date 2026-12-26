@@ -1,6 +1,5 @@
-version=0.3.2
-sha256=e2a2065854c30b9a815df992d1ed5bd930811d9483cec918b7806639d2f0e86b
+version=0.3.3
+sha256=bbac53d677fe5ccaef9f8065335c1dabc3ca5fe9d38ac90ed02560fc9af4e70e
 date=2026-12-26
 notes:
-- Right stick now moves the mouse left and right
-- The gamepad also works with analog switched off
+- New gamepad button layout for Minecraft
