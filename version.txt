@@ -1,7 +1,7 @@
-version=0.3.0
-sha256=5004c71fd48a9fe65966951d298a4d173f72da4cda77bc85f4dbc39fea80f217
+version=0.3.1
+sha256=2331fc027f8ba16e325bfdb653b7418fa93c637d7ec86e56f9ba20fbf6edc962
 date=2026-12-26
 notes:
-- Minecraft Pi: Reborn, fullscreen from the Games page
-- USB gamepad support: right stick is the mouse, left stick the arrow keys
-- In games the left stick moves with WASD
+- Left stick and D-pad now send W A S D
+- Better gamepad detection
+- pishell-pad --test now explains why no gamepad is found
