@@ -1,7 +1,7 @@
-version=0.2.0
-sha256=3abb3dea86efafb76b0e1175f1d1b160b4407e4b5ecbd769642fd270ec57db3f
-date=2026-12-24
+version=0.3.0
+sha256=5004c71fd48a9fe65966951d298a4d173f72da4cda77bc85f4dbc39fea80f217
+date=2026-12-26
 notes:
-- New Task Manager with Processes and Performance views
-- Automatic updates, with an Updates page in Settings
-- Falls back to the previous version if an update keeps crashing
+- Minecraft Pi: Reborn, fullscreen from the Games page
+- USB gamepad support: right stick is the mouse, left stick the arrow keys
+- In games the left stick moves with WASD
