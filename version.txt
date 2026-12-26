@@ -1,7 +1,6 @@
-version=0.3.1
-sha256=2331fc027f8ba16e325bfdb653b7418fa93c637d7ec86e56f9ba20fbf6edc962
+version=0.3.2
+sha256=e2a2065854c30b9a815df992d1ed5bd930811d9483cec918b7806639d2f0e86b
 date=2026-12-26
 notes:
-- Left stick and D-pad now send W A S D
-- Better gamepad detection
-- pishell-pad --test now explains why no gamepad is found
+- Right stick now moves the mouse left and right
+- The gamepad also works with analog switched off
